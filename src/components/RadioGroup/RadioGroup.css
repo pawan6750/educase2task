@@ -1,0 +1,68 @@
+.radio-group {
+  margin-bottom: 24px;
+}
+
+.radio-group__label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: 12px;
+}
+
+.radio-group__required {
+  color: var(--color-primary);
+}
+
+.radio-group__options {
+  display: flex;
+  gap: 24px;
+}
+
+.radio-group__option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.radio-group__option input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.radio-group__circle {
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--color-border);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.2s ease;
+  flex-shrink: 0;
+}
+
+.radio-group__option input:checked + .radio-group__circle {
+  border-color: var(--color-primary);
+}
+
+.radio-group__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: transparent;
+  transition: background-color 0.2s ease;
+}
+
+.radio-group__option input:checked + .radio-group__circle .radio-group__dot {
+  background-color: var(--color-primary);
+}
+
+.radio-group__text {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+}

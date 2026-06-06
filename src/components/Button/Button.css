@@ -1,0 +1,48 @@
+.btn {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease, opacity 0.2s ease;
+  line-height: 1.4;
+}
+
+.btn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.btn--primary {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.btn--primary:hover:not(:disabled) {
+  background-color: var(--color-primary-hover);
+}
+
+.btn--secondary {
+  background-color: #CEBAFB;
+  color: var(--color-text-primary);
+}
+
+.btn--secondary:hover:not(:disabled) {
+  background-color: #c0a8f5;
+}
+
+.btn--disabled {
+  background-color: var(--color-disabled);
+  color: var(--color-white);
+  cursor: not-allowed;
+}
+
+.btn--enabled {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.btn--enabled:hover {
+  background-color: var(--color-primary-hover);
+}

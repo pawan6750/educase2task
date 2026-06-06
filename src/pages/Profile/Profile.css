@@ -1,0 +1,93 @@
+.profile {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.profile__header {
+  padding: 16px 20px;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  background-color: var(--color-header-bg);
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.profile__content {
+  padding: 20px;
+  flex: 1;
+}
+
+.profile__user {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e8e8e8;
+  margin-bottom: 16px;
+}
+
+.profile__avatar-wrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.profile__avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.profile__camera-btn {
+  position: absolute;
+  bottom: -2px;
+  right: -4px;
+  width: 24px;
+  height: 24px;
+  background-color: var(--color-primary);
+  border: 2px solid var(--color-white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.profile__camera-btn svg {
+  width: 12px;
+  height: 12px;
+  fill: var(--color-white);
+}
+
+.profile__info {
+  flex: 1;
+  min-width: 0;
+}
+
+.profile__name {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: 4px;
+}
+
+.profile__email {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  margin-bottom: 12px;
+}
+
+.profile__bio {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  padding-bottom: 16px;
+  border-bottom: 1px dashed #d0d0d0;
+}
+
+.profile__footer {
+  flex: 1;
+  min-height: 200px;
+}
